@@ -24,3 +24,9 @@ Notes:
 - Instagram and TikTok links are not included because exact official profile URLs were not verified.
 - The provided ZEIPA promotional collage is used as the supplied brand image.
 - No prices are displayed.
+
+UPDATE:
+- Added supplied crispy-combo promotional artwork and food/drink collage.
+- Added a featured promotion section and extra menu imagery.
+- Used a crop of the emblem visible in the supplied promotion as a temporary logo asset. A separate high-resolution logo file was not among the files available in this chat.
+- Official Instagram profile URL could not be independently verified, so no guessed account link was added.
