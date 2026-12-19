@@ -30,3 +30,12 @@ UPDATE:
 - Added a featured promotion section and extra menu imagery.
 - Used a crop of the emblem visible in the supplied promotion as a temporary logo asset. A separate high-resolution logo file was not among the files available in this chat.
 - Official Instagram profile URL could not be independently verified, so no guessed account link was added.
+
+
+UPDATE NOTES (19 December 2026)
+- Applied the supplied ZEIPA logo consistently across all five pages.
+- Split the supplied ZEIPA social collage into separate photos for the menu categories.
+- Added Dabo Dabo and Crispy Combo promotion sections; customers are asked to confirm current availability.
+- Updated the Facebook profile link to the ZEIPA page associated with the supplied profile listing.
+- Kept the website price-free and retained WhatsApp enquiry links.
+- An Instagram URL was not present in the supplied files or verifiable public profile listing, so no guessed Instagram account was added.
